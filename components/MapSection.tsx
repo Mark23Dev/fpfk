@@ -33,7 +33,7 @@ const MapSection = () => {
             href="mailto:info@fpfkrombo.org"
             className="block text-gray-700 hover:text-purple-900 transition flex items-center gap-3"
           >
-            <span className="bg-amber-100 p-2 rounded-full text-amber-600 text-sm">✉️</span> info@fpfkrombo.org
+            <span className="bg-amber-100 p-2 rounded-full text-amber-600 text-sm">✉️</span> fpfkrombo@gmail.com
           </a>
         </div>
       </div>

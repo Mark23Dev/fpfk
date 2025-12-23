@@ -26,7 +26,7 @@ const SermonsEventsSection = () => {
 
           <div className="group relative rounded-3xl overflow-hidden shadow-2xl cursor-pointer transform hover:scale-105 transition duration-500">
             <img
-              src="https://images.unsplash.com/photo-1510936111840-65e151ad71bb?q=80&w=2090&auto=format&fit=crop"
+              src="/bishop-john.jpeg"
               alt="Sermon Thumbnail"
               className="w-full h-auto object-cover"
             />
@@ -41,9 +41,9 @@ const SermonsEventsSection = () => {
             {/* Caption */}
             <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/80 to-transparent text-white">
               <h3 className="text-2xl font-bold mb-1">
-                Walking in Divine Purpose
+                Holy Spirit
               </h3>
-              <p className="text-gray-300 text-sm">Pastor John Doe • Ephesians 2:10</p>
+              <p className="text-gray-300 text-sm">Bishop John Parteyie • Ephesians 2:10</p>
             </div>
           </div>
         </div>
@@ -71,8 +71,8 @@ const SermonsEventsSection = () => {
             {[
               {
                 date: "DEC 24",
-                title: "Christmas Eve Candlelight Service",
-                time: "6:00 PM - 8:00 PM",
+                title: "Christmas Kesha",
+                time: "8:00 PM - 4:00 AM",
                 location: "Main Sanctuary",
               },
               {

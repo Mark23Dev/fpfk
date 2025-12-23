@@ -34,10 +34,10 @@ const Footer = () => {
         <div>
           <h4 className="font-bold mb-4 text-amber-500">Ministries</h4>
           <ul className="space-y-2 text-sm text-blue-200">
-            <li><a href="#" className="hover:text-white transition">Men's Fellowship</a></li>
-            <li><a href="#" className="hover:text-white transition">Women's Guild</a></li>
+            <li><a href="#" className="hover:text-white transition">Youth Fellowship</a></li>
+            <li><a href="#" className="hover:text-white transition">Mid-week Fellowship</a></li>
             <li><a href="#" className="hover:text-white transition">Sunday School</a></li>
-            <li><a href="#" className="hover:text-white transition">Youth Network</a></li>
+            <li><a href="#" className="hover:text-white transition">Mid-week Prayers</a></li>
           </ul>
         </div>
 
