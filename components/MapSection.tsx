@@ -20,7 +20,7 @@ const MapSection = () => {
         <p className="text-gray-700 mb-2"><strong>FPFK Rombo Church</strong></p>
         <p className="text-gray-600 mb-6">
           P.O Box 123, Rombo<br />
-          Kajiado South, Kenya
+          Loitokitok, Kenya
         </p>
         <div className="space-y-3">
           <a
